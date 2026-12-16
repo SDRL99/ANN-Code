@@ -297,4 +297,4 @@ python ann_memristor_mnist.py
 
 ## Acknowledgements and citation
 
-*TODO: add authors, advisor, funding, and the paper(s) this work supports.*
+Sai Prakash Maddineni, Dr. Daphne Chen, Dr. Yifu Huang

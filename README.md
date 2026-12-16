@@ -2,8 +2,6 @@
 
 A software simulation that trains a small fully connected neural network on MNIST while forcing every weight update to obey the **asymmetric potentiation / depression behavior of an RRAM (memristive) synapse**. The device behavior enters through two numbers, `k_LTP` and `k_LTD`, which come from measured or fitted long-term potentiation (LTP) and long-term depression (LTD) conductance curves. By swapping in the pair measured for a given device condition, you can estimate what classification accuracy a neuromorphic crossbar built from that device could reach, before building the array.
 
-> **Script:** `1_ANN_Yifu_MEMRISTOR code.py` (rename to something without a space, e.g. `ann_memristor_mnist.py`, if you like)
-
 ---
 
 ## Table of contents
